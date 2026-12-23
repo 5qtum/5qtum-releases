@@ -1,0 +1,48 @@
+{
+  "schema": "5qtum.releases.index/v1",
+  "product": "5QTUM CLI",
+  "tag": "v0.1.0-devpreview.1",
+  "package_version": "0.1.0-devpreview.1",
+  "cli_version": "0.1.0",
+  "channel": "developer-preview",
+  "prerelease": true,
+  "release_url": "https://github.com/5qtum/5qtum-releases/releases/tag/v0.1.0-devpreview.1",
+  "assets_base_url": "https://github.com/5qtum/5qtum-releases/releases/download/v0.1.0-devpreview.1",
+  "platforms": [
+    {
+      "platform": "macos-arm64",
+      "status": "AVAILABLE \u2014 UNSIGNED",
+      "artifacts": [
+        {
+          "file": "5qtum-0.1.0-devpreview.1-macos-arm64.pkg",
+          "bytes": 4891537,
+          "sha256": "f3cefe3c6d191bb48bf76cf888ca8efa7215f4c0f29648b39aefbef2fb667a3b",
+          "url": "https://github.com/5qtum/5qtum-releases/releases/download/v0.1.0-devpreview.1/5qtum-0.1.0-devpreview.1-macos-arm64.pkg"
+        }
+      ]
+    },
+    {
+      "platform": "linux-x86_64",
+      "status": "PREVIEW",
+      "artifacts": [
+        {
+          "file": "5qtum-0.1.0-devpreview.1-linux-x86_64.tar.gz",
+          "bytes": 5655185,
+          "sha256": "8a95b88c3c996cf3b3af5707b9ce45a45cce0b38c11b34faa221c0cd0bdbcc67",
+          "url": "https://github.com/5qtum/5qtum-releases/releases/download/v0.1.0-devpreview.1/5qtum-0.1.0-devpreview.1-linux-x86_64.tar.gz"
+        },
+        {
+          "file": "5qtum_0.1.0-devpreview.1_amd64.deb",
+          "bytes": 4237140,
+          "sha256": "29bf3f9ab9aecd5b1a8271f195115f9a08c1ed56e931523b99fc23eb5bdabb48",
+          "url": "https://github.com/5qtum/5qtum-releases/releases/download/v0.1.0-devpreview.1/5qtum_0.1.0-devpreview.1_amd64.deb"
+        }
+      ]
+    },
+    {
+      "platform": "windows-x86_64",
+      "status": "NOT YET AVAILABLE",
+      "artifacts": []
+    }
+  ]
+}

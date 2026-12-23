@@ -1,0 +1,102 @@
+{
+  "schema": "5qtum.releases.manifest/v1",
+  "product": "5QTUM CLI",
+  "tag": "v0.1.0-devpreview.1",
+  "package_version": "0.1.0-devpreview.1",
+  "cli_version": "0.1.0",
+  "channel": "developer-preview",
+  "prerelease": true,
+  "release_status": "PARTIAL",
+  "source_deployment": "20261223T105923Z",
+  "repository": "https://github.com/5qtum/5qtum-releases",
+  "release_url": "https://github.com/5qtum/5qtum-releases/releases/tag/v0.1.0-devpreview.1",
+  "assets_base_url": "https://github.com/5qtum/5qtum-releases/releases/download/v0.1.0-devpreview.1",
+  "verified_at": "2026-12-23T11:23:13Z",
+  "platforms": [
+    {
+      "platform": "macos-arm64",
+      "architecture": "arm64",
+      "status": "AVAILABLE \u2014 UNSIGNED",
+      "signature": "none",
+      "notarization": "none",
+      "gatekeeper": "not-approved",
+      "artifacts": [
+        {
+          "file": "5qtum-0.1.0-devpreview.1-macos-arm64.pkg",
+          "bytes": 4891537,
+          "sha256": "f3cefe3c6d191bb48bf76cf888ca8efa7215f4c0f29648b39aefbef2fb667a3b",
+          "url": "https://github.com/5qtum/5qtum-releases/releases/download/v0.1.0-devpreview.1/5qtum-0.1.0-devpreview.1-macos-arm64.pkg"
+        }
+      ],
+      "requirements": [
+        "macOS ARM64 (Apple Silicon)",
+        "no Rust/Cargo required"
+      ],
+      "tested_on": "macOS 26.3.1, Apple M1; package payload and database verified; Installer.app system install not run; unsigned/not notarized",
+      "blockers": [
+        "Apple Developer ID Application/Installer credentials not available",
+        "notarization profile not available",
+        "privileged Installer.app system install not run"
+      ]
+    },
+    {
+      "platform": "linux-x86_64",
+      "architecture": "x86_64",
+      "status": "PREVIEW",
+      "signature": "none",
+      "notarization": "not-applicable",
+      "artifacts": [
+        {
+          "file": "5qtum-0.1.0-devpreview.1-linux-x86_64.tar.gz",
+          "bytes": 5655185,
+          "sha256": "8a95b88c3c996cf3b3af5707b9ce45a45cce0b38c11b34faa221c0cd0bdbcc67",
+          "url": "https://github.com/5qtum/5qtum-releases/releases/download/v0.1.0-devpreview.1/5qtum-0.1.0-devpreview.1-linux-x86_64.tar.gz"
+        },
+        {
+          "file": "5qtum_0.1.0-devpreview.1_amd64.deb",
+          "bytes": 4237140,
+          "sha256": "29bf3f9ab9aecd5b1a8271f195115f9a08c1ed56e931523b99fc23eb5bdabb48",
+          "url": "https://github.com/5qtum/5qtum-releases/releases/download/v0.1.0-devpreview.1/5qtum_0.1.0-devpreview.1_amd64.deb"
+        }
+      ],
+      "requirements": [
+        "x86_64 Linux",
+        "glibc >= 2.38",
+        "libgcc_s",
+        "no Rust/Cargo required"
+      ],
+      "tested_on": "Ubuntu 26.04.1 x86_64 native rootless lifecycle; clean Ubuntu 24.04 x86_64 rootfs with apt libc6/libgcc-s1; install/update/uninstall/reinstall; chroot, not a booted VM",
+      "blockers": []
+    },
+    {
+      "platform": "windows-x86_64",
+      "architecture": "x86_64",
+      "status": "NOT YET AVAILABLE",
+      "signature": "none",
+      "notarization": "not-applicable",
+      "artifacts": [],
+      "requirements": [
+        "Windows x86_64"
+      ],
+      "tested_on": "not verified",
+      "blockers": [
+        "fiveqtum-db storage layer is Unix-only and does not compile for Windows x86_64",
+        "no Authenticode certificate",
+        "no Windows runner or Defender test"
+      ]
+    }
+  ],
+  "documents": [
+    "README.md",
+    "INSTALL.md",
+    "SECURITY.md",
+    "CHANGELOG.md",
+    "NOTICE.md",
+    "COPYRIGHT.md",
+    "docs/verification.md",
+    "docs/linux.md",
+    "docs/macos-signing.md",
+    "docs/windows.md",
+    "docs/release-process.md"
+  ]
+}
